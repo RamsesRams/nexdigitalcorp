@@ -141,3 +141,7 @@ body:not(.open) .half .in{animation-play-state:paused}
 
 /* utilidades */
 .hl{font-style:normal;color:var(--red)}
+
+/* título para buscadores y lectores de pantalla */
+.oculto{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.lang{text-decoration:none}
